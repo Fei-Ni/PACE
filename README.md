@@ -7,7 +7,7 @@
 ### Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation
 
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-8b5cf6)](#citation)
-[![Paper](https://img.shields.io/badge/paper-coming%20soon-b31b1b?logo=arxiv&logoColor=white)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.04051-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.04051)
 [![Project Page](https://img.shields.io/badge/project-page-e07b39)](https://PACE-embodied-robotics.github.io)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Code](https://img.shields.io/badge/code-GitHub-181717?logo=github&logoColor=white)](https://github.com/Fei-Ni/PACE)
