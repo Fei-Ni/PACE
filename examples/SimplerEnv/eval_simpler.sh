@@ -18,7 +18,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 
-CKPT="${CKPT:-checkpoints/PACE-SimplerEnv}"
+CKPT="${CKPT:-runs/pace_bridge/checkpoints/steps_100000_pytorch_model.pt}"
 SIM_PYTHON="${SIM_PYTHON:-python}"
 SIMPLERENV_PATH="${SIMPLERENV_PATH:-}"
 POLICY_HOST="${POLICY_HOST:-127.0.0.1}"

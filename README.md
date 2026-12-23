@@ -36,7 +36,7 @@
 - **[2026-10]** Code, the LIBERO checkpoint, the online failure alarm and the progress-visualization toolkit are released.
 
 > [!NOTE]
-> This repository contains the PACE model code, training and evaluation scripts for **LIBERO** and **SimplerEnv (WidowX)**, the online failure alarm, a progress-visualization toolkit, and one released checkpoint per benchmark, retrained with this codebase.
+> This repository contains the PACE model code, training and evaluation scripts for **LIBERO** and **SimplerEnv (WidowX)**, the online failure alarm, a progress-visualization toolkit, and the released LIBERO checkpoint.
 
 ## 🔥 Highlights
 

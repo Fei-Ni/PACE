@@ -1,7 +1,6 @@
 # Copyright 2025 NVIDIA Corp. and affiliates. All rights reserved.
 # Licensed under the Apache License, Version 2.0 (see THIRD_PARTY_NOTICES.md).
 # Modified by [Junqiu YU/ Fudan University] in [2025].
-# Modification: [rm and add some connect adapter to match with starVLA, e.g., "rm "].
 # Action repeat is inspired by CogACT
 # Modified for PACE (2026): removed unused multi-embodiment encoders and the unused config dataclass.
 

@@ -70,7 +70,7 @@ framework:
 datasets:
   vla_data:
     dataset_py: lerobot_datasets
-    data_root_dir: datasets/LEROBOT_LIBERO_DATA  # placeholder; train_libero.sh passes $DATA_ROOT
+    data_root_dir: datasets/LEROBOT_LIBERO_DATA
     data_mix: libero_all  # primary + wrist views, resized to 224x224
     CoT_prompt: "Your task is {instruction}. To identify the key objects for your task. Locate their bounding boxes in [x1,y1,x2,y2] format."
     per_device_batch_size: 16

@@ -70,7 +70,7 @@ framework:
 datasets:
   vla_data:
     dataset_py: lerobot_datasets
-    data_root_dir: datasets/OXE_LEROBOT_DATASET  # placeholder; train_bridge.sh passes $DATA_ROOT
+    data_root_dir: datasets/OXE_LEROBOT_DATASET
     data_mix: bridge  # single view image_0, resized to 224x224
     image_size: [224, 224]  # inference-time resize of the client images
     CoT_prompt: "Your task is {instruction}. To identify the key objects for your task. Locate their bounding boxes in [x1,y1,x2,y2] format."
@@ -101,7 +101,7 @@ trainer:
     eps: 1.0e-08
     weight_decay: 1.0e-08
   # Warm start: StarVLA/Qwen3VL-GR00T-Bridge-RT-1 (Hugging Face), checkpoints/steps_20000_pytorch_model.pt.
-  pretrained_checkpoint: checkpoints/Qwen3VL-GR00T-Bridge-RT-1/checkpoints/steps_20000_pytorch_model.pt  # placeholder
+  pretrained_checkpoint: checkpoints/Qwen3VL-GR00T-Bridge-RT-1/checkpoints/steps_20000_pytorch_model.pt
   reload_modules: qwen_vl_interface,action_model
   reload_strict: false  # vocabulary rows are merged; new PACE modules keep their initialisation
   state_save_interval: 5000  # keep a resumable accelerate state in <run>/latest_state every N steps
